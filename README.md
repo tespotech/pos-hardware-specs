@@ -56,4 +56,4 @@ node tools/h193-ean13-weight-barcode.mjs --prefix 21 --plu 04582 --value 01345
 
 - **Compliance Documentation**: CE-EMC (`2014/30/EU`), FCC Class B SDoC (`47 CFR Part 15`), RoHS (`2015/863/EU`), UKCA Safety (`BS EN IEC 62368-1`)
 - **Headquarters**: Qingdao, Shandong, China
-- **B2B Engineering Desk**: `partner@tespotech.com` · WhatsApp: `+86 139 6977 6386` · [Request 24h FOB Quote](https://tespotech.com/contact-us/)
+- **B2B Engineering Desk**: `dir@tespotech.com` · WhatsApp: `+86 139 6977 6386` · [Request 24h FOB Quote](https://tespotech.com/contact-us/)
