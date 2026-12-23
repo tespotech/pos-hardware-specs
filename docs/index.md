@@ -52,6 +52,15 @@ node tools/h193-ean13-weight-barcode.mjs --prefix 21 --plu 04582 --value 01345
 
 ---
 
+## Field Engineering & Procurement Guides
+
+- [Built-In Thermal Printer POS (58mm vs 80mm) & RJ12 Cash Drawer Integration Guide (F1 / N2 / S3)](https://tespotech.com/pos-terminal-built-in-thermal-printer-58mm-80mm-rj12-cash-drawer-guide/)
+- [2026 POS Terminal Cost Breakdown: Factory FOB, Air DIM vs. Sea Freight & 3-Year TCO](https://tespotech.com/pos-system-hardware-cost-breakdown-b2b-guide/)
+- [POS Terminal Quote RFQ Specification Sheet (24h FOB Benchmark)](https://tespotech.com/pos-hardware-configuration-sheet-what-to-send-for-a-quote/)
+- [Self-Checkout Barcode Scanner Comparison: Embedded 2D Kiosk vs. Handheld](https://tespotech.com/self-checkout-barcode-scanner-comparison/)
+
+---
+
 ## Compliance & B2B Engineering Contact
 
 - **Compliance Documentation**: CE-EMC (`2014/30/EU`), FCC Class B SDoC (`47 CFR Part 15`), RoHS (`2015/863/EU`), UKCA Safety (`BS EN IEC 62368-1`)
