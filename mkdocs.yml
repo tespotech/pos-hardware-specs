@@ -1,0 +1,10 @@
+site_name: Tesp POS Hardware Specs
+site_url: https://tespotech.com/
+site_description: Commercial POS terminal, self-checkout kiosk (Z3), and barcode label scale (H193) hardware integration documentation by Tesp (Qingdao, Shandong, China).
+repo_url: https://github.com/tespotech/pos-hardware-specs
+nav:
+  - Overview: index.md
+  - ESC/POS 58mm & 80mm Reference: esc-pos-58mm-80mm-reference.md
+  - RJ12 Cash Drawer Pinout: rj12-cash-drawer-pinout.md
+  - Z3 Kiosk Mounting & I/O: z3-kiosk-mounting-and-io-checklist.md
+  - Regional Import Compliance: regional-import-compliance-matrix.md
