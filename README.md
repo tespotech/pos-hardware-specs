@@ -58,6 +58,10 @@ node tools/h193-ean13-weight-barcode.mjs --prefix 21 --plu 04582 --value 01345
 - [2026 POS Terminal Cost Breakdown: Factory FOB, Air DIM vs. Sea Freight & 3-Year TCO](https://tespotech.com/pos-system-hardware-cost-breakdown-b2b-guide/)
 - [POS Terminal Quote RFQ Specification Sheet (24h FOB Benchmark)](https://tespotech.com/pos-hardware-configuration-sheet-what-to-send-for-a-quote/)
 - [Self-Checkout Barcode Scanner Comparison: Embedded 2D Kiosk vs. Handheld](https://tespotech.com/self-checkout-barcode-scanner-comparison/)
+- [2026 Self-Checkout Kiosk Manufacturers in China (Objective Tiered Comparison)](https://tespotech.com/self-checkout-kiosk-manufacturers-china-tiered-comparison-guide/)
+- [Android vs. Windows IoT vs. x86 Linux/JavaPOS POS Hardware Guide](https://tespotech.com/android-pos-vs-windows-pos-hardware/)
+- [China POS Hardware Factory Verification & Pre-Pilot Audit Checklist](https://tespotech.com/pos-hardware-supplier-verification-before-pilot-order/)
+- [OS, Linux/JavaPOS & Android EDLA Checklist (Repo Doc)](docs/os-linux-javapos-android-edla-checklist.md)
 
 ---
 
